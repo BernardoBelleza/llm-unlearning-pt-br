@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Dados e modelos (não versionados: texto integral das notícias e pesos)
+*.txt
+!dados/urls/*.txt
+*.json
+*.jsonl
+*.safetensors
+*.bin
+*.pt
+corpus_*/
+modelos/
+saidas/
+
+# Segredos
+.env

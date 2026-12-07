@@ -1,0 +1,145 @@
+# URLs do assunto vizinho encontradas por busca na web (revisar antes de coletar).
+# Formato: tema<TAB>url. Linhas com # são ignoradas: comente uma URL para tirá-la da coleta.
+# O coletor descarta sozinho qualquer documento que cite o caso Banco Master.
+
+# ── fiagro_agrogalaxy: AgroGalaxy ───────────────────────────────────────────────
+fiagro_agrogalaxy	https://acionista.com.br/agrogalaxy-agxy3-atinge-recuperacao-judicial-e-enfrenta-desafios-na-reestruturacao-financeira/
+fiagro_agrogalaxy	https://www.suno.com.br/noticias/?p=606984
+fiagro_agrogalaxy	https://www.moneytimes.com.br/agrogalaxy-agxy3-tem-plano-de-recuperacao-judicial-aprovado-em-assembleia-de-credores-lmrs/
+fiagro_agrogalaxy	https://bpmoney.com.br/agro/agrogalaxy-adia-balanco-4t2024
+fiagro_agrogalaxy	https://euqueroinvestir.com/negocios/agrogalaxy-plano-de-recuperacao-aprovado-por-credores-divida-sera-reestruturada/
+fiagro_agrogalaxy	https://acionista.com.br/agrogalaxy-justica-homologa-recuperacao-judicial-em-meio-a-crise-bilionaria-urgente/
+fiagro_agrogalaxy	https://opopular.com.br/economia/recuperac-o-judicial-da-agrogalaxy-e-homologada-em-goias-1.3273305
+fiagro_agrogalaxy	https://acionista.com.br/agrogalaxy-agxy3-como-esta-a-situacao-da-recuperacao-judicial/
+fiagro_agrogalaxy	https://www.theagribiz.com/agribuzz/agrogalaxy-pede-recuperacao-judicial
+fiagro_agrogalaxy	https://acionista.com.br/agrogalaxy-agxy3-homologa-plano-e-promete-impacto-surpreendente-no-setor-agricola/
+fiagro_agrogalaxy	https://investnews.com.br/negocios/agrogalaxy-tem-plano-de-recuperacao-judicial-aprovado-por-assembleia/amp/
+fiagro_agrogalaxy	https://agfeed.com.br/negocios/credores-aprovam-plano-de-recuperacao-judicial-do-grupo-agrogalaxy/
+fiagro_agrogalaxy	https://www.analisedeacoes.com/noticias/agrogalaxy-agxy3-obtem-aprovacao-de-recuperacao-judicial-para-dividas-de-4-6-bilhoes/
+fiagro_agrogalaxy	https://agfeed.com.br/negocios/balanco-da-agrogalaxy-expoe-cicatrizes-da-faca-de-dois-gumes-da-recuperacao-judicial
+fiagro_agrogalaxy	https://investnews.com.br/negocios/agrogalaxy-lavoro-reestruturacao/amp/
+fiagro_agrogalaxy	https://acionista.com.br/agrogalaxy-venda-de-dividas-vencidas-e-recuperacao-judicial-em-foco/
+fiagro_agrogalaxy	https://visnoinvest.com.br/news/7016/agrogalaxy-recebe-proposta-de-r-683-milhoes-para-venda-de-creditos
+fiagro_agrogalaxy	https://www.theagribiz.com/empresas/insumos/aqua-capital-repassa-agrogalaxy-para-taua/
+fiagro_agrogalaxy	https://www.cnnbrasil.com.br/agro/ceo-e-cfo-da-agrogalaxy-renunciam/
+fiagro_agrogalaxy	https://www.moneytimes.com.br/agrogalaxy-agxy3-nega-transferencia-de-controle-da-aqua-capital-para-taua-partners-pads/
+fiagro_agrogalaxy	https://agfeed.com.br/negocios/agrogalaxy-nega-transferencia-de-controle-para-taua-partners
+
+# ── fiagro_agrogalaxy: Fiagros e CRAs ───────────────────────────────────────────
+fiagro_agrogalaxy	https://startupi.com.br/agtechs-e-o-credito-privado-emissao-de-cras-e-fiagros-estruturados-por-startups-do-agro/
+fiagro_agrogalaxy	https://www.suno.com.br/noticias/?p=620410
+fiagro_agrogalaxy	https://acionista.com.br/fiagros-outro-desafio-aparece-e-pode-assustar-o-setor/
+fiagro_agrogalaxy	https://agfeed.com.br/financas/o-copo-meio-cheio-e-meio-vazio-do-mercado-de-fiagros-sera-que-a-crise-acabou
+fiagro_agrogalaxy	https://bpmoney.com.br/mercado/fundos/cerca-de-90-dos-fiagros-amargam-desvalorizacao-neste-ano
+fiagro_agrogalaxy	https://www.nordinvestimentos.com.br/blog/por-que-fiagros-estao-caindo/
+fiagro_agrogalaxy	https://fiis.com.br/noticias/fiagros-sem-crise-conheca-5-fundos-sem-calote
+fiagro_agrogalaxy	https://www.seudinheiro.com/2024/bolsa-dolar/por-que-o-fiagro-da-itau-asset-rura11-sobe-na-b3-hoje-mesmo-diante-das-preocupacoes-em-relacao-a-calotes-de-cras-miql
+fiagro_agrogalaxy	https://acionista.com.br/fiagros-sao-incluidos-como-categoria-autonoma-de-fundo-pela-anbima/
+fiagro_agrogalaxy	https://comprerural.com/megaprodutor-de-tocantins-com-r-700-milhoes-em-dividas-paralisa-pagamentos/
+
+# ── fiagro_agrogalaxy: regulação dos Fiagros (CVM 214) ──────────────────────────
+fiagro_agrogalaxy	https://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/mercado-de-capitais-ij/fiagro-conheca-a-regulamentacao-definitiva-da-cvm-2
+fiagro_agrogalaxy	https://www.suno.com.br/noticias/?p=577719
+fiagro_agrogalaxy	https://monitormercantil.com.br/cvm-regulamenta-em-definitivo-o-fiagro/
+fiagro_agrogalaxy	https://www.anbima.com.br/pt_br/noticias/cvm-publica-norma-dos-fiagros-e-contempla-varias-sugestoes-da-anbima-na-regulamentacao-definitiva.htm
+fiagro_agrogalaxy	https://www.mattosfilho.com.br/unico/cvm-norma-regulamenta-fiagro/
+fiagro_agrogalaxy	https://cesconbarrieu.com.br/cvm-divulga-novo-arcabouco-regulatorio-dos-fiagros/
+fiagro_agrogalaxy	https://www.capitalaberto.com.br/conteudo-de-marca/machado-meyer-advogados/2024/04/fiagro-fundo-de-investimento-em-cadeias-agroindustriais
+fiagro_agrogalaxy	https://www.demarest.com.br/boletim-de-fundos-de-investimento-e-financas-estruturadas-setembro-2024/
+
+# ── fiagro_agrogalaxy: Grupo Safras, Lavoro e RJs no agro ───────────────────────
+fiagro_agrogalaxy	https://bpmoney.com.br/mercado/fiagros-grupo-safras-deve-pedir-recuperacao-judicial-em-breve
+fiagro_agrogalaxy	https://www.theagribiz.com/agronegocio/em-crise-grupo-safras-vai-pedir-recuperacao-judicial
+fiagro_agrogalaxy	https://acionista.com.br/grupo-safras-tem-pedido-cautelar-negado-e-agrava-crise/
+fiagro_agrogalaxy	https://www.theagribiz.com/agribuzz/grupo-safras-confirma-pedido-de-recuperacao-judicial/
+fiagro_agrogalaxy	https://www.bloomberglinea.com.br/agro/lavoro-fecha-acordo-de-recuperacao-extrajudicial-de-r-25-bilhoes-com-fornecedores/
+fiagro_agrogalaxy	https://www.novacana.com/noticias/lavoro-acordo-recuperacao-extrajudicial-r-2-5-bilhoes-fornecedores-230625
+fiagro_agrogalaxy	https://timesbrasil.com.br/empresas-e-negocios/agro/lavoro-anuncia-acordo-de-recuperacao-extrajudicial-avaliado-em-r-25-bilhoes/
+fiagro_agrogalaxy	https://agfeed.com.br/videos/agfeed-cnn-money/lavoro-busca-recuperacao-extrajudicial-para-dividas-de-r-25-bi
+fiagro_agrogalaxy	https://www.theagribiz.com/credito-rural/o-caso-lavoro-e-a-boa-fe-objetiva-nas-recuperacoes-do-agro/
+fiagro_agrogalaxy	https://www.cnnbrasil.com.br/blogs/fernanda-pressinott/agro/agro-registra-recorde-de-recuperacoes-judiciais/
+fiagro_agrogalaxy	https://www.infomoney.com.br/?p=3244358
+fiagro_agrogalaxy	https://agfeed.com.br/economia/recuperacao-judicial-dispara-no-agro-e-bate-recorde-no-segundo-trimestre-de-2025/
+fiagro_agrogalaxy	https://agfeed.com.br/economia/com-mais-de-600-pedidos-rjs-no-agro-batem-recorde-no-terceiro-tri-revela-serasa
+fiagro_agrogalaxy	https://www.canalrural.com.br/economia/recuperacao-judicial-no-agro-dispara-e-bate-recorde-em-2025-aponta-serasa-experian/
+fiagro_agrogalaxy	https://www.revistacultivar.com.br/noticias/agro-acumula-628-pedidos-de-recuperacao-judicial-no-3o-tri
+fiagro_agrogalaxy	https://mundocoop.com.br/agronegocio/pedidos-de-recuperacao-judicial-no-agro-crescem-56-e-batem-recorde-em-2025/
+
+# ── azul_gol_abra: Azul (Chapter 11) ────────────────────────────────────────────
+azul_gol_abra	https://movimentoeconomico.com.br/economia/negocios/2025/05/28/com-divida-de-r-31-bi-azul-se-prepara-para-pedir-recuperacao-judicial-nos-eua/
+azul_gol_abra	https://www.infomoney.com.br/?p=2885328
+azul_gol_abra	https://www.suno.com.br/noticias/?p=607440
+azul_gol_abra	https://acionista.com.br/azul-azul4-em-chapter-11-entenda-como-funciona-o-processo/
+azul_gol_abra	https://www.metropoles.com/mundo/justica-dos-eua-aprova-plano-de-recuperacao-judicial-da-azul
+azul_gol_abra	https://passageirodeprimeira.com/?p=495236
+azul_gol_abra	https://www.suno.com.br/noticias/?p=639564
+azul_gol_abra	https://www.suno.com.br/noticias/?p=639218
+azul_gol_abra	https://euqueroinvestir.com/negocios/azul-plano-reestruturacao-chapter-11-2026
+azul_gol_abra	https://www.diariodepernambuco.com.br/economia/2026/02/11708020-azul-fecha-acordo-de-uss-200-milhoes-com-american-e-united-airlines.html
+azul_gol_abra	https://www.seudinheiro.com/2026/empresas/azul-azul53-fecha-acordo-de-us-300-milhoes-com-american-airlines-united-airlines-e-credores-para-sair-do-chapter-11-acoes-sobem-na-bolsa-lvgb/
+azul_gol_abra	https://www.poder360.com.br/poder-economia/azul-conclui-recuperacao-judicial-nos-eua-e-sai-do-chapter-11/
+azul_gol_abra	https://www.suno.com.br/noticias/?p=642665
+azul_gol_abra	https://investidor10.com.br/amp/noticias/azul-azul53-supera-recuperacao-judicial-nos-estados-unidos-acoes-voam-60-118733/
+azul_gol_abra	https://acionista.com.br/azul-azul4-supera-desafios-e-luz-no-final-o-tunel-comeca-a-aparecer-veja/
+
+# ── azul_gol_abra: Gol e Abra (Chapter 11) ──────────────────────────────────────
+azul_gol_abra	https://istoedinheiro.com.br/holding-abra-vai-investir
+azul_gol_abra	https://www.bloomberglinea.com.br/negocios/controlador-da-gol-e-da-avianca-discute-reestruturacao-com-credores-dizem-fontes
+azul_gol_abra	https://acionista.com.br/gol-linhas-aereas-inicia-reestruturacao-no-chapter-11-para-reduzir-dividas-e-crescer/
+azul_gol_abra	https://www.suno.com.br/noticias/?p=582975
+azul_gol_abra	https://mercadoeconsumo.com.br/06/11/2024/economia/gol-firma-acordo-de-apoio-ao-plano-de-reestruturacao-que-preve-conversao-de-dividas-em-acoes/
+azul_gol_abra	https://www.mercadoeeventos.com.br/?p=583177
+azul_gol_abra	https://pontospravoar.com/gol-abra-firmam-acordo-apoio-ao-plano-reestruturacao/
+azul_gol_abra	https://www.mercadoeeventos.com.br/?p=584913
+azul_gol_abra	https://paraibabusiness.com.br/gol-anuncia-plano-de-reestruturacao-e-quer/
+azul_gol_abra	https://www.infomoney.com.br/mercados/gol-goll4-juiz-marca-para-20-de-maio-audiencia-sobre-plano-de-reestruturacao/
+azul_gol_abra	https://www.bloomberglinea.com.br/mercados/gol-fecha-acordo-para-sair-da-recuperacao-judicial/
+azul_gol_abra	https://www.bloomberglinea.com.br/negocios/gol-obtem-aprovacao-de-acordo-para-deixar-chapter-11-nos-eua/
+azul_gol_abra	https://euqueroinvestir.com/acoes/gol-goll4-tem-plano-de-reorganizacao-aprovado-nos-eua-e-planeja-saida-do-chapter-11
+azul_gol_abra	https://acionista.com.br/gol-goll4-segue-azul-azul4-e-converte-divida-em-acoes-para-credores-entenda/
+
+# ── azul_gol_abra: codeshare e Cade ─────────────────────────────────────────────
+azul_gol_abra	https://istoedinheiro.com.br/tribunal-cade-avaliar-codeshare-azul-e-gol
+azul_gol_abra	https://www.suno.com.br/noticias/?p=620350
+azul_gol_abra	https://www.panrotas.com.br/aviacao/empresas/2025/09/azul-rebate-questionamentos-sobre-acordo-de-voos-e-fusao-com-a-gol_220991.html
+azul_gol_abra	https://mercadoeconsumo.com.br/03/09/2025/economia/azul-e-gol-nao-podem-expandir-rotas-sob-codeshare-ate-cade-analisar-o-merito-do-contrato/
+azul_gol_abra	https://jornaldebrasilia.com.br/noticias/economia/superintendencia-geral-do-cade-diz-que-codeshare-de-azul-e-gol-devera-ser-notificado-ao-orgao/
+azul_gol_abra	https://www.jornalopcao.com.br/brasil/gol-e-azul-encerram-acordo-de-cooperacao-comercial-749708/
+azul_gol_abra	https://www.mercadoeeventos.com.br/?p=635379
+azul_gol_abra	https://mercadoeconsumo.com.br/14/11/2025/economia/cade-conclui-que-processo-sobre-codeshare-entre-azul-e-gol-perdeu-objeto/
+
+# ── pix_drex_cripto: marco das prestadoras de ativos virtuais (Res. BCB 519–521) ─
+pix_drex_cripto	https://www.pinheiroguimaraes.com.br/banco-central-publica-novas-regras-para-criptoativos/
+pix_drex_cripto	https://www.barbieriadvogados.com/regulamentacao-de-criptoativos-pelo-banco-central-analise-critica-do-novo-marco-normativo/
+pix_drex_cripto	https://www.mobiletime.com.br/noticias/10/11/2025/banco-central-criptoativos/
+pix_drex_cripto	https://capitalaberto.com.br/?p=278959
+pix_drex_cripto	https://www.infomoney.com.br/?p=3097528
+pix_drex_cripto	https://movimentoeconomico.com.br/opiniao/artigos/2025/11/12/regulamentacao-de-criptomoedas-pelo-bc-traz-um-novo-marco-para-o-setor/
+pix_drex_cripto	https://acionista.com.br/criptomoedas-nova-regulamentacao-do-banco-central-gera-otimismo-e-desafios/
+pix_drex_cripto	https://euqueroinvestir.com/moedas/bc-enquadra-stablecoins-como-operacoes-de-cambio-e-abre-caminho-para-cobranca-de-iof
+
+# ── pix_drex_cripto: Drex ───────────────────────────────────────────────────────
+pix_drex_cripto	https://www.poder360.com.br/poder-tech/bc-anuncia-inicio-da-2a-fase-de-testes-do-drex-o-real-digital/
+pix_drex_cripto	https://acionista.com.br/drex-e-adiado-para-fim-de-2025-devido-a-resultados-negativos-dos-testes-com-solucoes-de-privacidade/
+pix_drex_cripto	https://www.letsmoney.com.br/banco-central/drex-falha-bc-recomecar/
+pix_drex_cripto	https://olhardigital.com.br/2025/11/05/pro/drex-real-digital-pode-ter-mudado-de-rumo-ou-chegado-ao-fim/
+pix_drex_cripto	https://forbes.com.br/escolhas-do-editor/2025/11/banco-central-abandona-o-blockchain-do-drex-o-projeto-do-real-digital/
+
+# ── pix_drex_cripto: tokenização (CVM) ──────────────────────────────────────────
+pix_drex_cripto	https://www.letsmoney.com.br/noticias/cvm-grupo-tokenizacao-regime-experimental/
+pix_drex_cripto	https://www.irib.org.br/tokenizacao-imobiliaria-mercado-deve-estar-atento-com-o-futuro-da-consulta-publica-da-cvm-para-regulamentacao-da-prestacao-de-servicos-de-ativos-virtuais/
+pix_drex_cripto	https://www.capitalaberto.com.br/regulacao/2023/07/visao-da-cvm-sobre-tokens-de-renda-fixa-desagrada-emissores
+
+# ── pix_drex_cripto: Pix Automático, MED 2.0 e Open Finance ─────────────────────
+pix_drex_cripto	https://www.letsmoney.com.br/p/executivo-do-bc-avalia-pix-e-projeta-avan-os-e-novidades
+pix_drex_cripto	https://www.band.com.br/radio-bandeirantes/noticias/pix-ultrapassa-volume-de-2024-e-bc-destaca-adocao-recorde-em-cinco-anos-202511171152
+pix_drex_cripto	https://mundocoop.com.br/economia-negocios/pix-se-consolida-como-referencia-global-com-r-35-trilhoes-movimentados/
+pix_drex_cripto	https://tiinside.com.br/19/12/2025/2025-o-ano-em-que-a-inovacao-financeira-ganhou-escala/
+pix_drex_cripto	https://sbtnews.sbt.com.br/noticia/economia/pix-tera-novas-regras-para-proteger-vitimas-de-golpes-veja-quais
+pix_drex_cripto	https://canaltech.com.br/mercado/novas-regras-do-pix-entenda-o-que-muda-de-fato-com-o-med-20/
+pix_drex_cripto	https://blog.asaas.com/release/novas-regras-de-seguranca-do-pix/
+pix_drex_cripto	https://olhardigital.com.br/2026/02/02/seguranca/golpe-no-pix-novas-regras-de-seguranca-sao-obrigatorias-a-partir-de-hoje/
+pix_drex_cripto	https://transfeera.com/blog/med-pix-2-0/
+pix_drex_cripto	https://mercadoeconsumo.com.br/28/11/2025/economia/bc-confirma-portabilidade-de-credito-no-open-finance-para-fevereiro-de-2026/
+pix_drex_cripto	https://fenacon.org.br/noticias/banco-central-lanca-portabilidade-de-credito-no-open-finance/
+pix_drex_cripto	https://finsidersbrasil.com.br/economia-open/bc-discute-novas-portabilidades-e-open-finance-dos-recebiveis/
